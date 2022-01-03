@@ -3,7 +3,7 @@
 ## Header
 
 | Offset | Name | Name | Name | Name |
-| -- | -- | -- | -- |
+| -- | -- | -- | -- | -- |
 | Version | MS-DOS 1.25 | MS-DOS 2.0 | MS-DOS 2.0 | |
 | File | COMMAND.ASM | DOSSYM.ASM / DOSSYM_v211.ASM | EXEC.ASM | |
 | Struct | `RUNVAR` | `EXE_file` | `exec_internal_buffer` | `IMAGE_DOS_HEADER` |
